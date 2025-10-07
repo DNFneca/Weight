@@ -1,0 +1,11 @@
+name: Weight
+version: '1.2.1'
+authors:
+  - DNFneca
+main: minecraftcivilizations.com.weight.Weight
+depends:
+  - MinecraftCivilizationsCore
+api-version: '1.21'
+commands:
+  setitemweight:
+  setdefaultitemweight:
